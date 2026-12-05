@@ -1,4 +1,7 @@
-![GISOev Banner](GISOev.jpg)
+<img width="2912" height="1440" alt="23847" src="https://github.com/user-attachments/assets/21033d0d-38e6-4059-99ed-1067ab5b041f" />
+
+
+
 
 🌐 **Bahasa:** [English](README.md) · [Bahasa Indonesia](README_ID.md) · 📦 [Download Releases](https://github.com/veLbin67/GISOev/releases)
 
