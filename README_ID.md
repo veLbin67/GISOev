@@ -43,3 +43,5 @@ Dikembangkan oleh **veL** ([Telegram](https://t.me/vlbin67) · [Grup Diskusi](ht
 ## 4. Menemukan Bug?
 
 Buka **Sistem → Log & Data → Ekspor .txt** untuk menyimpan log diagnostik ke folder `Download/`, lalu kirim ke [Grup Diskusi](https://t.me/vlbinchat67).
+
+Semua project MRVL di sini dibuat sebagai proyek hobi pribadi. Jika terasa bermanfaat, silakan dukung lewat donasi atau bantu tingkatkan stabilitas dengan mengirim log dan laporan bug. Dilarang keras menyalin mentah, menjiplak, atau mirror/re-upload tanpa mencantumkan sumber rilis asli.
