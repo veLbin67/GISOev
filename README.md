@@ -42,3 +42,5 @@ Developed by **veL** ([Telegram](https://t.me/vlbin67) · [Discussion Group](htt
 ## 4. Found a Bug or Need Help?
 
 Open **System → Logs & Data → Export .txt** to save the live diagnostic report into `Download/`, then share it in the [Discussion Group](https://t.me/vlbinchat67).
+
+All MRVL projects here are built as personal hobby projects. If you find them useful, feel free to support via donations or help improve stability by sending logs and bug reports. Strictly no copying, cloning, or mirroring/redistributing without linking the original release source.
