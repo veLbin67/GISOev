@@ -19,4 +19,3 @@
 - **25 Device Presets**, **18 GPU Presets**, and **12 CPU Presets**, paired with separate Quick Templates (*FPS Dev* vs *FPS GPU*), ROM build identity masking, and profile compatibility checks
 - **Built-in Utilities:** Complete Shader Cache cleaner, Auto-Scan + safe stale-target cleanup, hardware probe, live log diagnostics, full configuration backup/restore, and clean Factory Reset
 - Lightweight matte UI with improved responsiveness, interactive app-card tips, and quick links for Tako donations & Telegram support
-```[span_0](start_span)[span_0](end_span)
