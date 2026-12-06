@@ -1,29 +1,22 @@
-# Changelog
+# GISOev v1.0 — Initial Release
 
-## v1.0 — Initial Public Release
-- **Runtime-Only Zygisk Engine (~44KB):** Zero `/system` edits (`skip_mount`),
-  auto-unloads when only Device/COW spoofing is enabled, and includes strict
-  UID/process exemptions.
-- **Device & Native Stealth (COW):** Per-app `android.os.Build.*` and isolated
-  Bionic COW properties (`ro.product.*`, `ro.soc.model`, `ro.build.fingerprint`,
-  multi-partition `system_ext`/`odm`/`product`).
-- **VIP Spoof Features (100% Free):**
-  - **Bootloader Green (COW):** Masks `verifiedbootstate`, `flash.locked`, and
-    `vbmeta.device_state` per app without global `resetprop`.
-  - **Serial Spoof + 1-Tap Randomizer:** Per-app deterministic or randomized
-    `Build.SERIAL` & `ro.serialno` / `ro.boot.serialno`.
-  - **Hide USB / ADB Debug (COW):** Masks `sys.usb.*`, `FunctionFS`, `adbd`,
-    and `ro.debuggable` per app.
-- **Opt-In GPU & CPU Spoof:**
-  - OpenGL ES, EGL & Vulkan ICD spoofing (official Qualcomm, ARM & Samsung
-    driver IDs), PSO `VkPipelineCache` sync, `GL-Only` mode, and loader rescan.
-  - Per-app isolated `/proc/cpuinfo` bind-mount (`unshare`).
-- **Cockpit WebUI & Safeguards:**
-  - Makima Cinnabar Obsidian & Warm Paper UI with 1-tap Quick Templates
-    (`Unlock FPS`, `Stealth`, `Full Flagship`, `Reset`).
-  - Safe **Clear Shader Cache** (preserves logins & game data), Live Last-Hit
-    status, `GPU` filter, uninstalled target cleaner, and non-destructive
-    **Scan Games**.
-  - **16 Device Presets**, **10 GPU Presets**, **6 CPU Templates**, backup &
-    restore (`/sdcard/GISOev/`), and Emergency Safe Mode (`/sdcard/GISOev/SAFE`).
-  - Anti-tamper friendly (`PairIP`, Tencent `ACE`) without inline binary hooks.
+**Runtime Device, GPU, CPU & Bootloader Spoofer (Android 11–17 ARM64)**
+
+## Architecture & Compatibility
+- Ultra-lightweight native Zygisk module (~48 KB) — 100% free, no companion APK, and no paywall
+- **100% Runtime-Only** with zero modifications to `/system` (bootloop-safe), enforced with strict ARM64 & Android 11+ (SDK 30+) installation checks
+- Full support for **KernelSU**, **Magisk** (standard ZIP installer & Action button auto-WebUI), **APatch**, and `updateJson`
+
+## Stealth, Spoofing & Graphics Engine
+- **Stealth Mode (Default):** Per-app isolated spoofing for both Java `Build.*` fields and Native System Properties (COW); automatically unloads itself from memory once active (0 apps enabled out of the box)
+- **System & Integrity Spoofing:** Automatic Security Patch spoof, Bootloader Green state (COW), independent Serial spoof (with 1-Tap Randomizer), and USB/ADB hiding
+- **Opt-in GPU Spoof (OpenGL ES, EGL & Vulkan ICD):** Spoofs Renderer, Vendor, GPU ID, official Qualcomm/ARM/Samsung driver profiles, cross-vendor & same-vendor Shader/Pipeline Cache synchronization, GL Extensions filtering, GL-Only mode, and cross-user Shader Cache cleanup — tested to unlock **120 FPS** in Valorant Mobile
+- **Opt-in CPU Spoof:** Per-app `/proc/cpuinfo` spoofing backed by strict SELinux rules
+- **Safety & Anti-Tamper:** Instant Safe Mode (`/sdcard/GISOev/SAFE`), Boot Anti-Lag, FUSE Safe, and engineered to pass strict anti-tamper checks (PairIP, Tencent ACE) without inline hooks
+
+## Cockpit WebUI v2.1 (Cinnabar Obsidian & Ash Alabaster)
+- English default UI, compatible with Android 11–17, featuring a unified **3-Tab layout** (*Home*, *Apps*, *System*)
+- **25 Device Presets**, **18 GPU Presets**, and **12 CPU Presets**, paired with separate Quick Templates (*FPS Dev* vs *FPS GPU*), ROM build identity masking, and profile compatibility checks
+- **Built-in Utilities:** Complete Shader Cache cleaner, Auto-Scan + safe stale-target cleanup, hardware probe, live log diagnostics, full configuration backup/restore, and clean Factory Reset
+- Lightweight matte UI with improved responsiveness, interactive app-card tips, and quick links for Tako donations & Telegram support
+```[span_0](start_span)[span_0](end_span)
