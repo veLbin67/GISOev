@@ -1,14 +1,14 @@
 # GISOev v1.1 — Crimson Stealth Edition
 
-▸ Full MRVL Design System 6.0/6.5 overhaul (Crimson Stealth Edition) with HIT badges
-▸ Borderless Asymmetric Segmented Cards, spring-loaded switches, subtle rims, and translucent glass cards
-▸ Live Sandbox preview for UI styles & corner softness (Sharp / Studio / Plush) with sticky preview mode
-▸ 6 background textures (Grid, Glow, Matte, Dots, Rings, Abyss) with Intensity wave slider + Power Saving mode
-▸ Capsule & Full Navigation Bar options, Search Hub, Picker, Matrix Gauge, vertical Timeline, and isolated Danger Zone
-▸ 4-filter Logs with search, hook statistics, and swipe-down sheet dismissal
-▸ Bento 2x2 telemetry with Squircle Badges, Settings Hub, glowing About page, and [OFF|ON] segmented pills
-▸ Opt-in Settings.Global proxy (device_name / ADB), Vulkan driver info, marketname & Settings.Global fixes, and DenyList detector
-▸ Separated Hardware vs. Debug exports and crash logcat capture
+- Full MRVL Design System 6.0/6.5 overhaul (Crimson Stealth Edition) with HIT badges
+- Borderless Asymmetric Segmented Cards, spring-loaded switches, subtle rims, and translucent glass cards
+- Live Sandbox preview for UI styles & corner softness (Sharp / Studio / Plush) with sticky preview mode
+- 6 background textures (Grid, Glow, Matte, Dots, Rings, Abyss) with Intensity wave slider + Power Saving mode
+- Capsule & Full Navigation Bar options, Search Hub, Picker, Matrix Gauge, vertical Timeline, and isolated Danger Zone
+- 4-filter Logs with search, hook statistics, and swipe-down sheet dismissal
+- Bento 2x2 telemetry with Squircle Badges, Settings Hub, glowing About page, and [OFF|ON] segmented pills
+- Opt-in Settings.Global proxy (device_name / ADB), Vulkan driver info, marketname & Settings.Global fixes, and DenyList detector
+- Separated Hardware vs. Debug exports and crash logcat capture
 
 
 # GISOev v1.0 — Initial Release
